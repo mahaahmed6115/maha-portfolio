@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maha Ahmed Mohamed - Professional Full-Stack Mobile Developer (Flutter & Firebase) Portfolio Website. Explore projects, skills, and certifications.">
+    <title>Maha Ahmed | Full-Stack Mobile Developer Portfolio</title>
+    
+    <!-- Google Fonts (Inter, Outfit & Cairo for Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (Fallback) -->
+    <link rel="icon" type="image/png" href="assets/avatar.png">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="logo-link">Maha<span>.Ahmed</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active" data-i18n="nav-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="nav-skills">Skills</a></li>
+                    <li><a href="#experience" class="nav-link" data-i18n="nav-experience">Experience</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav-projects">Projects</a></li>
+                    <li><a href="#education" class="nav-link" data-i18n="nav-education">Education</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="control-btn theme-btn" id="theme-btn" aria-label="Toggle Theme">
+                    <!-- Moon Icon (Dark Mode active default) -->
+                    <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <!-- Sun Icon (hidden by default) -->
+                    <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+
+                <!-- Language Toggle Button -->
+                <button class="control-btn lang-btn" id="lang-btn" aria-label="Switch Language">العربية</button>
+
+                <a href="#contact" class="cta-btn cta-nav" data-i18n="nav-hire">Hire Me</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="sparkles-container" id="sparkles-container"></div>
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge hero-badge" data-i18n="hero-badge">Available for Projects</span>
+                <h1 class="hero-title">
+                    <span data-i18n="hero-greet">Hi, I'm</span> <span class="text-gradient">Maha Ahmed</span>
+                </h1>
+                <h2 class="hero-subtitle"><span id="typewriter"></span><span class="typewriter-cursor">|</span></h2>
+                <p class="hero-desc" data-i18n="hero-desc">
+                    Specializing in building high-performance, scalable, and user-centric mobile applications using <strong>Flutter & Firebase</strong>. Bridging elegant UI/UX design with robust backends and AI-driven solutions.
+                </p>
+                <div class="hero-info-grid">
+                    <div class="hero-info-item">
+                        <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span data-i18n="hero-loc">Assiut, Egypt</span>
+                    </div>
+                    <div class="hero-info-item">
+                        <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>meho6115@gmail.com</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span data-i18n="hero-btn-work">View Featured Work</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span data-i18n="hero-btn-contact">Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/mahaahmed6115" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/mahaahmeedd" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://mariam-sm.github.io/portfolio" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Portfolio Mirror">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-img-backdrop"></div>
+                <div class="hero-img-border">
+                    <img src="assets/avatar.png" alt="Maha Ahmed Mohamed Avatar" class="hero-img">
+                </div>
+                <div class="floating-badge badge-1">
+                    <span class="badge-num" data-i18n="badge-g-score">200/200</span>
+                    <span class="badge-lbl" data-i18n="badge-g-label">Graduation Project A+</span>
+                </div>
+                <div class="floating-badge badge-2">
+                    <span class="badge-num" data-i18n="badge-cgpa">3.65</span>
+                    <span class="badge-lbl" data-i18n="badge-cgpa-label">CGPA Bachelor CS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header scroll-fade">
+                <span class="section-subtitle" data-i18n="about-subtitle">Get to Know Me</span>
+                <h2 class="section-title" data-i18n="about-title">About Me</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text scroll-fade">
+                    <h3 data-i18n="about-header">Building the Future of Mobile Application Development</h3>
+                    <p data-i18n="about-p1">
+                        I am a dedicated <strong>Full-Stack Mobile Developer</strong> with an intense passion for crafting robust, high-performance, and visually captivating mobile applications using the Flutter framework. 
+                    </p>
+                    <p data-i18n="about-p2">
+                        With a firm academic background in Computer Science and specialized certifications, I bridge the gap between pixel-perfect, interactive UI/UX designs and complex, scalable backend cloud architectures. I thrive on solving complex technical challenges, applying clean software patterns, and leveraging AI models to create smarter, highly optimized systems.
+                    </p>
+                    
+                    <div class="objective-box">
+                        <h4 data-i18n="about-obj-lbl">Objective</h4>
+                        <p data-i18n="about-obj-desc">
+                            Seeking to leverage strong architectural foundations, Flutter expertise, and AI-driven solutions to deliver high-quality, impactful business applications.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-stats scroll-fade">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-number" data-i18n="stat-years">2+</span>
+                            <span class="stat-label" data-i18n="stat-years-lbl">Years Freelancing</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-i18n="stat-camps">4+</span>
+                            <span class="stat-label" data-i18n="stat-camps-lbl">Major Bootcamps</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-i18n="stat-project">100%</span>
+                            <span class="stat-label" data-i18n="stat-project-lbl">A+ Graduation Project</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-i18n="stat-cgpa">3.65</span>
+                            <span class="stat-label" data-i18n="stat-cgpa-lbl">Cumulative GPA</span>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-details">
+                        <ul>
+                            <li><strong data-i18n="detail-name">Name:</strong> Maha Ahmed Mohamed</li>
+                            <li><strong data-i18n="detail-loc">Location:</strong> Assiut, Egypt (Open to remote)</li>
+                            <li><strong>Phone:</strong> +20 1154419778</li>
+                            <li><strong data-i18n="detail-lang">Languages:</strong> Arabic (Native), English (Fluent)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header scroll-fade">
+                <span class="section-subtitle" data-i18n="skills-subtitle">What I Bring to the Table</span>
+                <h2 class="section-title" data-i18n="skills-title">Technical Skills</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Card 1: Mobile Development -->
+                <div class="skill-card scroll-fade">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                        </div>
+                        <h3 data-i18n="skills-c1-title">Mobile Development</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>Riverpod</li>
+                        <li>BLoC</li>
+                        <li>Provider</li>
+                        <li>Flutter Hooks</li>
+                        <li>Kotlin (Native Android)</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 2: Backend & Cloud -->
+                <div class="skill-card scroll-fade">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                        </div>
+                        <h3 data-i18n="skills-c2-title">Backend & Cloud</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Firebase Auth</li>
+                        <li>Cloud Firestore</li>
+                        <li>Cloud Functions</li>
+                        <li>RESTful APIs</li>
+                        <li>FastAPI</li>
+                        <li>ASP.NET Core (.NET)</li>
+                        <li>JSON Serialization</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 3: AI & Innovations -->
+                <div class="skill-card scroll-fade">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3 data-i18n="skills-c3-title">AI Integration</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Google Gemini API</li>
+                        <li>LLM Integration</li>
+                        <li>Prompt Engineering</li>
+                        <li>AI-Driven UX Flow</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 4: UI/UX Design -->
+                <div class="skill-card scroll-fade">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path><path d="M12 6V12L16 14"></path></svg>
+                        </div>
+                        <h3 data-i18n="skills-c4-title">UI/UX Design</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Figma</li>
+                        <li>Adobe XD</li>
+                        <li>Wireframing</li>
+                        <li>High-Fidelity Mockups</li>
+                        <li>User Journey Mapping</li>
+                        <li>Interactive Prototyping</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 5: Architecture -->
+                <div class="skill-card scroll-fade">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3 data-i18n="skills-c5-title">Architecture</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Clean Architecture</li>
+                        <li>SOLID Principles</li>
+                        <li>MVVM Pattern</li>
+                        <li>State Management Flow</li>
+                        <li>Type-Safe Data Modeling</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 6: Tools & Productivity -->
+                <div class="skill-card scroll-fade">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                        </div>
+                        <h3 data-i18n="skills-c6-title">Tools & Productivity</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Postman API Tool</li>
+                        <li>Office Suite</li>
+                        <li>Problem-Solving</li>
+                        <li>Technical Mentoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <div class="section-header scroll-fade">
+                <span class="section-subtitle" data-i18n="exp-subtitle">My Professional Path</span>
+                <h2 class="section-title" data-i18n="exp-title">Work Experience</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item scroll-fade">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" data-i18n="exp-t1-date">2026 - Present</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-t1-title">Software Developer</h3>
+                        <span class="timeline-company" data-i18n="exp-t1-company">Freelance Projects</span>
+                        <p class="timeline-desc" data-i18n="exp-t1-desc">
+                            Delivering robust end-to-end mobile applications for global and local clients using the Flutter framework and Firebase services.
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li data-i18n="exp-t1-bullet1">Develop end-to-end mobile applications using Flutter and Firebase, ensuring seamless functionality and high-quality performance.</li>
+                            <li data-i18n="exp-t1-bullet2">Design and prototype intuitive user interfaces using Figma, translating visual concepts into high-fidelity mobile experiences.</li>
+                            <li data-i18n="exp-t1-bullet3">Integrate AI services, including the Gemini API, to enhance application intelligence, conversational agents, and user interaction.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item scroll-fade">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" data-i18n="exp-t2-date">2025 - 2026</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-t2-title">Freelance Software Developer & UI/UX Designer</h3>
+                        <span class="timeline-company" data-i18n="exp-t2-company">Independent Work</span>
+                        <p class="timeline-desc" data-i18n="exp-t2-desc">
+                            Pioneered UI design and mobile structures for startup founders and business entities, bridging clean architecture with premium design concepts.
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li data-i18n="exp-t2-bullet1">Mobile Development: Build end-to-end mobile applications using Flutter and Firebase, ensuring scalable, high-performance codebases.</li>
+                            <li data-i18n="exp-t2-bullet2">UI/UX Design: Lead the design process from wireframing to high-fidelity prototyping in Figma, creating intuitive and user-centric interfaces.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header scroll-fade">
+                <span class="section-subtitle" data-i18n="proj-subtitle">Real-World Implementations</span>
+                <h2 class="section-title" data-i18n="proj-title">Featured Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: HireUp -->
+                <article class="project-card scroll-fade">
+                    <div class="project-card-header">
+                        <div class="project-accent-glow glow-1"></div>
+                        <div class="project-title-area">
+                            <span class="project-meta" data-i18n="proj-t1-meta">Recruitment Platform</span>
+                            <h3 data-i18n="proj-t1-title">HireUp: AI-Powered Recruitment</h3>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <p data-i18n="proj-t1-desc">
+                            A comprehensive, smart recruitment platform tailored for job seekers and recruiters. Integrates advanced state management and secure communication channels.
+                        </p>
+                        <ul class="project-bullets">
+                            <li data-i18n="proj-t1-b1">Developed a highly responsive and fluid UI for both recruiters and job seekers.</li>
+                            <li data-i18n="proj-t1-b2">Implemented complex state management and business logic to handle real-time data flow with the .NET backend.</li>
+                            <li data-i18n="proj-t1-b3">Designed and prototyped the entire high-fidelity user experience in Figma.</li>
+                            <li data-i18n="proj-t1-b4">Integrated RESTful APIs for authentication, job postings, and user profile operations.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>.NET Core</span>
+                            <span>RESTful APIs</span>
+                            <span>Figma UI/UX</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <a href="https://github.com/mahaahmed6115" class="project-link" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span data-i18n="proj-link-repo">View Repository</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: BMI Calculator -->
+                <article class="project-card scroll-fade">
+                    <div class="project-card-header">
+                        <div class="project-accent-glow glow-2"></div>
+                        <div class="project-title-area">
+                            <span class="project-meta" data-i18n="proj-t2-meta">Health & Fitness</span>
+                            <h3 data-i18n="proj-t2-title">BMI Calculator & Fitness Tracker</h3>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <p data-i18n="proj-t2-desc">
+                            A specialized fitness-tracking mobile app focusing on precise body index calculations, real-time suggestion feeds, and user-centric data persistence.
+                        </p>
+                        <ul class="project-bullets">
+                            <li data-i18n="proj-t2-b1">Focuses on precise algorithmic calculations and instant real-time feedback.</li>
+                            <li data-i18n="proj-t2-b2">Designed a clean, engaging UI/UX in Figma using sleek health-centric styles.</li>
+                            <li data-i18n="proj-t2-b3">Calculates BMI, dynamic classifications, and displays personalized health suggestions.</li>
+                            <li data-i18n="proj-t2-b4">Utilized Provider & Riverpod for fluid state management and smooth interface responsiveness.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Provider</span>
+                            <span>Riverpod</span>
+                            <span>Figma Design</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <a href="https://github.com/mahaahmed6115" class="project-link" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span data-i18n="proj-link-repo">View Repository</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3: News App -->
+                <article class="project-card scroll-fade">
+                    <div class="project-card-header">
+                        <div class="project-accent-glow glow-3"></div>
+                        <div class="project-title-area">
+                            <span class="project-meta" data-i18n="proj-t3-meta">Real-Time News</span>
+                            <h3 data-i18n="proj-t3-title">Global & Local News App</h3>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <p data-i18n="proj-t3-desc">
+                            A dynamic reader app fetching real-time global news articles directly from REST APIs. Highlights type-safe data parsing and multi-category layout filtering.
+                        </p>
+                        <ul class="project-bullets">
+                            <li data-i18n="proj-t3-b1">Fetches up-to-date global and local news articles directly via HTTP network operations.</li>
+                            <li data-i18n="proj-t3-b2">Implemented HTTP network calls using Dio, handling type-safe Dart models.</li>
+                            <li data-i18n="proj-t3-b3">Designed an intuitive reader layout with multi-category tab filtering (politics, tech, business).</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>REST APIs</span>
+                            <span>Dio / Http</span>
+                            <span>JSON Serialization</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <a href="https://github.com/mahaahmed6115" class="project-link" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span data-i18n="proj-link-repo">View Repository</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="education-section section" id="education">
+        <div class="container">
+            <div class="education-layout">
+                <!-- Education Block -->
+                <div class="edu-block scroll-fade">
+                    <div class="section-header align-left">
+                        <span class="section-subtitle" data-i18n="edu-subtitle">Academic Foundations</span>
+                        <h2 class="section-title" data-i18n="edu-title">Education</h2>
+                        <div class="section-underline"></div>
+                    </div>
+
+                    <div class="education-card">
+                        <div class="edu-card-header">
+                            <div class="edu-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="edu-card-title">Bachelor's Degree in Computer Science</h3>
+                                <span class="edu-org" data-i18n="edu-card-org">Egyptian E-Learning University (EELU)</span>
+                            </div>
+                        </div>
+                        <div class="edu-details">
+                            <div class="edu-meta-row">
+                                <span class="edu-date" data-i18n="edu-card-date">2022 – 2026</span>
+                                <span class="edu-gpa" data-i18n="edu-card-gpa">GPA: 3.65 / 4.00</span>
+                            </div>
+                            <p data-i18n="edu-card-desc">
+                                Specialization in Core Computing Sciences. Graduated with a high distinction and achieved full marks for the graduation thesis.
+                            </p>
+                            <div class="edu-badge-highlight">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <span data-i18n="edu-card-badge">Graduation Project: Full Mark (200/200) - Grade: A+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Block -->
+                <div class="cert-block scroll-fade">
+                    <div class="section-header align-left">
+                        <span class="section-subtitle" data-i18n="cert-subtitle">Professional Growth</span>
+                        <h2 class="section-title" data-i18n="cert-title">Certifications & Training</h2>
+                        <div class="section-underline"></div>
+                    </div>
+
+                    <div class="certifications-list">
+                        <!-- Cert 1 -->
+                        <div class="cert-item">
+                            <div class="cert-marker"></div>
+                            <div class="cert-info">
+                                <h4 data-i18n="cert-c1-title">UI/UX Design Certification</h4>
+                                <span class="cert-provider" data-i18n="cert-c1-provider">DEPI (Digital Egypt Pioneers Initiative) | 2025</span>
+                                <p data-i18n="cert-c1-desc">Comprehensive training covering design systems, user research, wireframing, and high-fidelity prototyping using Figma.</p>
+                            </div>
+                        </div>
+
+                        <!-- Cert 2 -->
+                        <div class="cert-item">
+                            <div class="cert-marker"></div>
+                            <div class="cert-info">
+                                <h4 data-i18n="cert-c2-title">Mobile Application Development (Kotlin)</h4>
+                                <span class="cert-provider" data-i18n="cert-c2-provider">ITI (Information Technology Institute) | 2024</span>
+                                <p data-i18n="cert-c2-desc">Intensive native Android engineering covering architectural components, layout styling, and background thread execution.</p>
+                            </div>
+                        </div>
+
+                        <!-- Cert 3 -->
+                        <div class="cert-item">
+                            <div class="cert-marker"></div>
+                            <div class="cert-info">
+                                <h4 data-i18n="cert-c3-title">Web Designer Certification</h4>
+                                <span class="cert-provider" data-i18n="cert-c3-provider">NTI (National Telecommunication Institute) | 2024</span>
+                                <p data-i18n="cert-c3-desc">Focused on responsive web development layouts, media constraints, CSS styling paradigms, and layout systems.</p>
+                            </div>
+                        </div>
+
+                        <!-- Cert 4 -->
+                        <div class="cert-item">
+                            <div class="cert-marker"></div>
+                            <div class="cert-info">
+                                <h4 data-i18n="cert-c4-title">Flutter Development Bootcamp</h4>
+                                <span class="cert-provider" data-i18n="cert-c4-provider">Atomica | 2026</span>
+                                <p data-i18n="cert-c4-desc">Advanced cross-platform training, focusing on Riverpod/BLoC state management patterns, hooks, and clean architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header scroll-fade">
+                <span class="section-subtitle" data-i18n="contact-subtitle">Let's Connect</span>
+                <h2 class="section-title" data-i18n="contact-title">Contact Me</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info scroll-fade">
+                    <h3 data-i18n="contact-header">Let's collaborate on your next mobile experience</h3>
+                    <p data-i18n="contact-p">
+                        Whether you are looking to build a high-performance cross-platform application, integrate intelligence via Gemini API, or prototype premium user experiences, let's talk.
+                    </p>
+                    
+                    <div class="contact-details-list">
+                        <div class="details-item">
+                            <div class="details-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <span class="details-title" data-i18n="contact-details-email">Email Me</span>
+                                <a href="mailto:meho6115@gmail.com" class="details-value">meho6115@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="details-item">
+                            <div class="details-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <span class="details-title" data-i18n="contact-details-phone">Call Me</span>
+                                <a href="tel:+201154419778" class="details-value">+20 1154419778</a>
+                            </div>
+                        </div>
+
+                        <div class="details-item">
+                            <div class="details-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <span class="details-title" data-i18n="contact-details-loc">Location</span>
+                                <span class="details-value" data-i18n="hero-loc">Assiut, Egypt</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="contact-form-container scroll-fade">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="form-name" data-i18n="contact-form-name">Your Name</label>
+                            <input type="text" id="form-name" placeholder="John Doe" required>
+                            <span class="error-msg" id="error-name" data-i18n="contact-error-name">Please enter your name.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-email" data-i18n="contact-form-email">Your Email</label>
+                            <input type="email" id="form-email" placeholder="john@example.com" required>
+                            <span class="error-msg" id="error-email" data-i18n="contact-error-email">Please enter a valid email address.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-subject" data-i18n="contact-form-subject">Subject</label>
+                            <input type="text" id="form-subject" placeholder="Project Discussion" required>
+                            <span class="error-msg" id="error-subject" data-i18n="contact-error-subject">Please enter a subject.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message" data-i18n="contact-form-message">Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Tell me about your project needs..." required></textarea>
+                            <span class="error-msg" id="error-message" data-i18n="contact-error-message">Please write a message.</span>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submit-btn">
+                            <span class="btn-text" data-i18n="contact-form-submit">Send Message</span>
+                            <span class="btn-loader"></span>
+                        </button>
+                        
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <a href="#home">Maha<span>.Ahmed</span></a>
+                <p data-i18n="footer-desc">Full-Stack Mobile Developer portfolio built with custom HTML, CSS, and JS.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4 data-i18n="footer-nav-title">Navigation</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav-home">Home</a></li>
+                    <li><a href="#about" data-i18n="nav-about">About</a></li>
+                    <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
+                    <li><a href="#projects" data-i18n="nav-projects">Projects</a></li>
+                    <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials">
+                <h4 data-i18n="footer-social-title">Find Me Online</h4>
+                <div class="social-links">
+                    <a href="https://github.com/mahaahmed6115" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+                    <a href="https://linkedin.com/in/mahaahmeedd" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="https://mariam-sm.github.io/portfolio" target="_blank" rel="noopener noreferrer" aria-label="Portfolio Mirror">Portfolio</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-copy">&copy; 2026 Maha Ahmed Mohamed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </a>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
